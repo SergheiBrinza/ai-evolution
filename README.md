@@ -15,12 +15,17 @@ AI does not need a chin. It needs working memory, but differently. Usual compari
 
 ## In short
 
-- **Four functions in five already work, almost none at human level.** For 132 of the 161 traits that have a function, it works at least partly in deployed systems: 82% (95% CI 75–87). Only 2 traits are rated at human level, both on weak evidence and neither confirmed by the blind check.
-- **The usual answer is "needed, but differently"**, on another substrate or in another form: 71% of trait × role pairs in our coding. A blind second coder gave 53% on a sample, so the share lies somewhere between a half and 70%.
-- **27 traits are needed by no role, and 16 of them emerge in AI anyway**, for example circumventing a task instead of completing it. In 9 of the 16 what emerges is only an analogue of a process, and the blind check did not cover this mark. The register is a list of what to measure.
+- **Four functions in five already work, almost none at human level.** For 132 of the 161 traits that have a function, it works at least partly in deployed systems: 82% (95% CI 75–87). Only 2 traits are rated at human level, both with reliability C. The blind check did not confirm one of them; the other did not fall into the sample.
+- **The usual answer is "needed, but differently"**, on another substrate or in another form: 71% of trait × role pairs in our coding. A blind second coder gave 53% on a sample where our coding gave 70%; the share lies somewhere between a half and 70%.
+- **27 traits are needed by no role, and 16 of them emerge in AI anyway**, for example circumventing a task instead of completing it. In 9 of the 16 what emerges is only an analogue of a process, and the blind check did not cover this mark. The "not needed" register is therefore also a list of what has to be measured.
 - **On experience, the gaps differ.** For humans, data on structure is most often missing or limited (10 of 20 traits); for AI, a reliable report (17 of 20). Coded by a single coder, not rechecked.
 
 These shares describe this map and its codebook, not the evolutionary heritage as a whole.
+
+## Links
+
+- Paper (Zenodo): https://doi.org/10.5281/zenodo.25134884
+- Preprint (alphaXiv): https://www.alphaxiv.org/pdf/2612.evolutionary-heritage-in-ai-map-of-173-traits
 
 ## Method
 
@@ -31,7 +36,7 @@ Each trait passes through the same projection:
 | Element | What it records |
 |---|---|
 | Evidence | 2,440 claims from six knowledge bases (biology, psyche and culture, AI and robots, mechanisms of development, law, syntheses), each with level A–D |
-| Embodiment, P0–P4 | P1 human level · P2 deployed, but narrower · P3 prototype only · P4 no data · P0 no function of its own |
+| Embodiment, P0–P4 | P1 human level or above across a broad range of conditions · P2 deployed, but narrower · P3 prototype only · P4 no data · P0 no function of its own |
 | Roles | M model · R robot · RP robot-person (a robot with a name, memory and social presence) |
 | Verdict | needed · needed differently · not needed |
 | Reasons, N1–N7 | e.g. N1 another substrate · N2 evolutionary trade-off · N3 harmful to people · N5 law and society decide · N7 precaution towards the system |
@@ -73,13 +78,13 @@ P2 dominates: a coder who gave P2 to every card would already match 77.5%. Outsi
 - The blind check covers only the final ratings, not the function wording, the selection of evidence or the summary statuses.
 - Assignment to P3 or P4 is unstable; only the split "works at least partly / does not work" is reliable.
 - 117 of the 173 cards contain a norm set by the author; in the psyche and honesty blocks this applies to almost every card (66 of 68 and 12 of 12).
-- The shares depend on codebook rules (for example "organ → needed differently") and on how traits were divided; every trait counts equally.
+- The shares depend on codebook rules (for example "organ → differently") and on how traits were divided; every trait counts equally.
 - The list of traits has no strict criterion for an "evolutionary trait".
 - A snapshot: the median date of the data is July 2026.
 
 ## Data and code
 
-The register of 173 cards, the codebook, both codings of the blind check and the analysis scripts will be released openly with a DOI, under their own licence. The underlying knowledge bases will follow as a separate dataset.
+The register of 173 cards, the full codebook, the packets and both codings of the blind check, the table of disagreements and the analysis scripts will be released openly with a DOI. The underlying knowledge bases will follow as a separate dataset.
 
 ## Citation
 
@@ -96,7 +101,7 @@ The register of 173 cards, the codebook, both codings of the blind check and the
 
 ## AI assistance
 
-The paper used Claude-family models (Anthropic) to search and check literature, draft and audit the cards, compute statistics, and draft and translate the text; Fable 5.2 was the blind second coder. All references were checked against OpenAlex. This README was drafted with AI assistance (Claude) from the paper's text and fact-checked against it by a separate model session. The author set the goals and principles of the project, checked the text and is responsible for its content.
+The paper used Claude-family models (Anthropic) to search and check literature, draft and audit the cards, compute statistics, and draft and translate the text; Fable 5.2 was the blind second coder. All references were checked against OpenAlex. The author set the goals and guiding principles of the project, checked the text and is responsible for its content. This README was drafted with AI assistance (Claude) from the paper's text and fact-checked against it by a separate model session.
 
 ## Licence
 
