@@ -25,7 +25,7 @@ These shares describe this map and its codebook, not the evolutionary heritage a
 ## Links
 
 - Paper (PDF, version 2): [paper/Brinza-2026-Evolutionary-Heritage-in-AI-v2.pdf](paper/Brinza-2026-Evolutionary-Heritage-in-AI-v2.pdf), the same file as the Zenodo record
-- Paper (Zenodo, version 2): https://doi.org/10.5281/zenodo.25433372 (all versions: https://doi.org/10.5281/zenodo.25134883)
+- Paper (Zenodo): https://doi.org/10.5281/zenodo.25134883
 - Preprint (alphaXiv): https://www.alphaxiv.org/pdf/2612.evolutionary-heritage-in-ai-map-of-173-traits
 
 ## Method
@@ -105,7 +105,7 @@ The register of 173 cards, the full codebook, the packets and both codings of th
 
 - **The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models** · [doi:10.5281/zenodo.21845022](https://doi.org/10.5281/zenodo.21845022) · [GitHub](https://github.com/SergheiBrinza/the-second-loop)
 - **Human cell types with the oldest and youngest marker genes** · [doi:10.5281/zenodo.25285660](https://doi.org/10.5281/zenodo.25285660) · [GitHub](https://github.com/SergheiBrinza/cell-types-gene-age)
-- **Deception as a Shortcut: An Economy Hypothesis Assessed against Evidence from Animals, Humans and Artificial Agents** · [doi:10.5281/zenodo.25430777](https://doi.org/10.5281/zenodo.25430777) · [GitHub](https://github.com/SergheiBrinza/deception-as-a-shortcut)
+- **Deception as a Shortcut: An Economy Hypothesis Assessed against Evidence from Animals, Humans and Artificial Agents** · [doi:10.5281/zenodo.25430776](https://doi.org/10.5281/zenodo.25430776) · [GitHub](https://github.com/SergheiBrinza/deception-as-a-shortcut)
 
 ## Licence
 
