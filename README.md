@@ -3,9 +3,9 @@
 **A map of 173 traits**
 
 Serghei Brinza · Independent Researcher, Vienna, Austria · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)<br>
-Series: *AI and Humans: A Comparison of Development and Evolution* · Preprint, 12 December 2026
+Series: *AI and Humans: A Comparison of Development and Evolution* · Preprint, version 2, 20 December 2026
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134884-blue)](https://doi.org/10.5281/zenodo.25134884)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134883-blue)](https://doi.org/10.5281/zenodo.25134883)
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-preprint-b31b1b)](https://www.alphaxiv.org/pdf/2612.evolutionary-heritage-in-ai-map-of-173-traits)
 [![Paper licence: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -24,7 +24,8 @@ These shares describe this map and its codebook, not the evolutionary heritage a
 
 ## Links
 
-- Paper (Zenodo): https://doi.org/10.5281/zenodo.25134884
+- Paper (PDF, version 2): [paper/Brinza-2026-Evolutionary-Heritage-in-AI-v2.pdf](paper/Brinza-2026-Evolutionary-Heritage-in-AI-v2.pdf), the same file as the Zenodo record
+- Paper (Zenodo, version 2): https://doi.org/10.5281/zenodo.25433372 (all versions: https://doi.org/10.5281/zenodo.25134883)
 - Preprint (alphaXiv): https://www.alphaxiv.org/pdf/2612.evolutionary-heritage-in-ai-map-of-173-traits
 
 ## Method
@@ -94,7 +95,7 @@ The register of 173 cards, the full codebook, the packets and both codings of th
                and which does AI not need? A map of 173 traits},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25134884}
+  doi       = {10.5281/zenodo.25134883}
 }
 ```
 
