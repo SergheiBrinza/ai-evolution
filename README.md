@@ -2,8 +2,8 @@
 
 **A map of 173 traits**
 
-Serghei Brinza · Independent Researcher · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)<br>
-Preprint, 12 December 2026
+Serghei Brinza · Independent Researcher, Vienna, Austria · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)<br>
+Series: *AI and Humans: A Comparison of Development and Evolution* · Preprint, 12 December 2026
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134884-blue)](https://doi.org/10.5281/zenodo.25134884)
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-preprint-b31b1b)](https://www.alphaxiv.org/pdf/2612.evolutionary-heritage-in-ai-map-of-173-traits)
@@ -97,6 +97,14 @@ The register of 173 cards, the full codebook, the packets and both codings of th
   doi       = {10.5281/zenodo.25134884}
 }
 ```
+
+## Other papers in the series
+
+*AI and Humans: A Comparison of Development and Evolution*
+
+- **The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models** · [doi:10.5281/zenodo.21845022](https://doi.org/10.5281/zenodo.21845022) · [GitHub](https://github.com/SergheiBrinza/the-second-loop)
+- **Human cell types with the oldest and youngest marker genes** · [doi:10.5281/zenodo.25285660](https://doi.org/10.5281/zenodo.25285660) · [GitHub](https://github.com/SergheiBrinza/cell-types-gene-age)
+- **Deception as a Shortcut: An Economy Hypothesis Assessed against Evidence from Animals, Humans and Artificial Agents** · [doi:10.5281/zenodo.25430777](https://doi.org/10.5281/zenodo.25430777) · [GitHub](https://github.com/SergheiBrinza/deception-as-a-shortcut)
 
 ## Licence
 
